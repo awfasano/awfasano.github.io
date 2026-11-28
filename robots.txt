@@ -5,3 +5,7 @@ Sitemap: https://awfasano.github.io/aicademy-pages/sitemap.xml
 Sitemap: https://awfasano.github.io/Paintu3D/sitemap.xml
 Sitemap: https://awfasano.github.io/shareclean/sitemap.xml
 Sitemap: https://awfasano.github.io/homekeep-site/sitemap.xml
+Sitemap: https://awfasano.github.io/tvremote/sitemap.xml
+Sitemap: https://awfasano.github.io/sendsmall/sitemap.xml
+Sitemap: https://awfasano.github.io/returnready/sitemap.xml
+Sitemap: https://awfasano.github.io/pdfready/sitemap.xml
