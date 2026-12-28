@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free PDF and video size calculators, home reminders and guides</title>
+<meta name="description" content="Check photo metadata, estimate PDF and video file sizes, set a home maintenance reminder or troubleshoot a TV connection with free browser tools.">
+<link rel="canonical" href="https://awfasano.github.io/tools/">
+<link rel="icon" href="../directory.svg" type="image/svg+xml">
+<meta property="og:title" content="Free tools and guides by Anthony Fasano">
+<meta property="og:description" content="Work out a PDF page size, fit a video into an upload limit or plan your next maintenance date.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://awfasano.github.io/tools/">
+<meta property="og:image" content="https://awfasano.github.io/app-icons/6822133500.jpg">
+<link rel="stylesheet" href="../directory.css">
+<link rel="stylesheet" href="tools.css">
+<script src="budget.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Free tools and guides",
+  "url": "https://awfasano.github.io/tools/",
+  "author": {"@type": "Person", "name": "Anthony Fasano", "url": "https://awfasano.github.io/"},
+  "isPartOf": {"@type": "WebSite", "url": "https://awfasano.github.io/", "name": "Apps by Anthony Fasano"},
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "PDF page size calculator", "url": "https://awfasano.github.io/tools/#pdf"},
+      {"@type": "ListItem", "position": 2, "name": "Video size calculator", "url": "https://awfasano.github.io/sendsmall/video-size-calculator.html"},
+      {"@type": "ListItem", "position": 3, "name": "Home maintenance reminder calculator", "url": "https://awfasano.github.io/homekeep-site/resources/maintenance-reminder-calculator.html"},
+      {"@type": "ListItem", "position": 4, "name": "TV connection troubleshooter", "url": "https://awfasano.github.io/tvremote/tv-not-showing-up.html"},
+      {"@type": "ListItem", "position": 5, "name": "JPEG photo metadata checker", "url": "https://awfasano.github.io/shareclean/photo-metadata-checker.html"}
+    ]
+  }
+}
+</script>
+</head>
+<body class="resources">
+<a class="skip" href="#main">Skip to tools</a>
+<header>
+  <a class="brand" href="../"><img width="30" height="30" src="../directory.svg" alt="">Anthony Fasano</a>
+  <nav aria-label="Main"><a href="../#apps">Apps</a><a href="#tips">Guides</a></nav>
+</header>
+<main id="main">
+  <h1>Free tools &amp; guides</h1>
+  <p class="intro">Use these tools in your browser. No app or account required.</p>
+  <div class="jump" role="group" aria-label="Choose a task">
+    <a href="#pdf">PDF size</a>
+    <a href="https://awfasano.github.io/sendsmall/video-size-calculator.html">Video size</a>
+    <a href="https://awfasano.github.io/homekeep-site/resources/maintenance-reminder-calculator.html">Home reminders</a>
+    <a href="https://awfasano.github.io/tvremote/tv-not-showing-up.html">TV setup</a>
+    <a href="https://awfasano.github.io/shareclean/photo-metadata-checker.html">Photo privacy</a>
+    <a href="#tips">All guides</a>
+  </div>
+  <div class="launchers">
+    <section id="pdf" aria-labelledby="pdf-title">
+      <p class="kicker"><img class="icon" width="36" height="36" src="../app-icons/6822133500.jpg" alt="">PDFReady</p>
+      <h2 id="pdf-title">PDF page size calculator</h2>
+      <p>How small should each scan be to fit one PDF into an upload limit?</p>
+      <div id="calculator" hidden>
+        <div class="inputs">
+          <label>Upload limit (MB)
+            <input id="limit" type="text" inputmode="decimal" value="10" autocomplete="off" aria-describedby="limit-hint">
+          </label>
+          <label>Number of pages
+            <input id="pages" type="text" inputmode="numeric" value="12" autocomplete="off" aria-describedby="pages-hint">
+          </label>
+        </div>
+        <p class="sr" id="limit-hint">Use 0.01 to 10,000 megabytes with up to two decimal places.</p>
+        <p class="sr" id="pages-hint">Enter a whole number between 1 and 10,000.</p>
+        <output for="limit pages" id="budget" aria-live="polite" aria-atomic="true"></output>
+        <p class="fine">This estimate reserves 10% for PDF overhead and uses 1,000 KB per MB. Check the final file size and readability before submitting.</p>
+      </div>
+      <noscript>
+        <p>Multiply your limit in MB by 900 and divide by the number of pages. A 10 MB limit across 12 pages gives about 750 KB per page. This leaves 10% for overhead. Check the finished PDF before uploading.</p>
+      </noscript>
+      <div class="pdf-links">
+        <a href="https://awfasano.github.io/pdfready/pdf-too-large-to-upload.html">How to shrink a PDF</a>
+        <a href="https://apps.apple.com/app/apple-store/id6822133500?pt=121042041&amp;ct=pdfbudget&amp;mt=8">PDFReady on the App Store</a>
+      </div>
+    </section>
+    <div class="more-tools">
+      <a class="launcher" href="https://awfasano.github.io/sendsmall/video-size-calculator.html">
+        <img class="icon" src="../app-icons/6822126081.jpg" width="58" height="58" alt="">
+        <div><h2>Video size calculator</h2>
+        <p>Enter a clip length and upload limit to estimate a target bitrate. No video upload needed.</p>
+        <span>Calculate a bitrate <i aria-hidden="true">→</i></span></div>
+      </a>
+      <a class="launcher" href="https://awfasano.github.io/homekeep-site/resources/maintenance-reminder-calculator.html">
+        <img class="icon" src="../app-icons/6760328977.jpg" width="58" height="58" alt="">
+        <div><h2>Home maintenance reminder</h2>
+        <p>Enter the last service date and repeat interval. Save the next due date to your calendar.</p>
+        <span>Plan a reminder <i aria-hidden="true">→</i></span></div>
+      </a>
+      <a class="launcher" href="https://awfasano.github.io/tvremote/tv-not-showing-up.html">
+        <img class="icon" src="../app-icons/6835672593.jpg" width="58" height="58" alt="">
+        <div><h2>TV not showing up?</h2>
+        <p>Work through the connection checks when your phone can’t find your TV on Wi-Fi.</p>
+        <span>Troubleshoot a connection <i aria-hidden="true">→</i></span></div>
+      </a>
+      <a class="launcher" href="https://awfasano.github.io/shareclean/photo-metadata-checker.html">
+        <img class="icon" src="../app-icons/6759267207.jpg" width="58" height="58" alt="">
+        <div><h2>Photo metadata checker</h2>
+        <p>Look for GPS, time and camera tags in a JPEG before sharing. The file stays in your browser.</p>
+        <span>Check a JPEG <i aria-hidden="true">→</i></span></div>
+      </a>
+    </div>
+  </div>
+  <section id="tips" aria-labelledby="tips-title">
+    <h2 id="tips-title">Step-by-step guides</h2>
+    <div class="topics">
+      <div>
+        <h3>Share photos privately</h3>
+        <a href="https://awfasano.github.io/shareclean/remove-location-from-photos-iphone.html">Remove a location from an iPhone photo</a>
+        <a href="https://awfasano.github.io/shareclean/remove-metadata-from-photos-before-selling-online.html">Check photos before listing an item for sale</a>
+        <a href="https://awfasano.github.io/shareclean/what-is-exif-data-photo-metadata.html">Understand EXIF data</a>
+      </div>
+      <div>
+        <h3>Send a smaller file</h3>
+        <a href="https://awfasano.github.io/sendsmall/compress-video-for-email.html">Make a video fit an email attachment</a>
+        <a href="https://awfasano.github.io/pdfready/scan-documents-to-one-pdf.html">Scan documents into one PDF</a>
+        <a href="https://awfasano.github.io/pdfready/merge-pdfs-iphone.html">Merge PDFs on iPhone or iPad</a>
+      </div>
+      <div>
+        <h3>Keep up with a home</h3>
+        <a href="https://awfasano.github.io/homekeep-site/resources/first-year-homeowner-maintenance-checklist.html">Plan your first year as a homeowner</a>
+        <a href="https://awfasano.github.io/homekeep-site/resources/appliance-warranty-maintenance-tracker.html">Print an appliance and warranty tracker</a>
+        <a href="https://awfasano.github.io/homekeep-site/seasonal-home-maintenance-schedule.html">Organize maintenance by season</a>
+      </div>
+      <div>
+        <h3>Connect a TV</h3>
+        <a href="https://awfasano.github.io/tvremote/#compatibility">Check which controls your TV supports</a>
+        <a href="https://awfasano.github.io/tvremote/lost-tv-remote.html">Use your phone if you lost the TV remote</a>
+      </div>
+      <div>
+        <h3>Manage purchases</h3>
+        <a href="https://awfasano.github.io/returnready/track-return-deadlines.html">Track a store’s return deadline</a>
+        <a href="https://awfasano.github.io/returnready/keep-receipts-for-warranty.html">Keep a receipt for a warranty claim</a>
+      </div>
+      <div>
+        <h3>Study from class notes</h3>
+        <a href="https://awfasano.github.io/aicademy-pages/study-notes-to-practice.html">Turn a page of notes into practice questions</a>
+        <a href="https://awfasano.github.io/aicademy-pages/aicademy-3.html">Practice with AIcademy on iPhone or iPad</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><a href="../">All apps by Anthony Fasano</a><a href="#main">Back to tools ↑</a></footer>
+</body>
+</html>

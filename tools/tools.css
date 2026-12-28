@@ -1,0 +1,71 @@
+.resources header nav a{display:inline-flex}
+.resources main{padding:clamp(10px,2.3vw,30px) 0 52px}
+.resources :is(main,section){scroll-margin-top:20px}
+.resources h1{font-size:clamp(2.15rem,4.5vw,3.4rem)}
+.intro{font-size:clamp(1rem,1.5vw,1.23rem);color:#485979;margin:12px 0 28px}
+.jump{display:none}
+.launchers,.more-tools,.topics{display:grid;gap:18px}
+.launchers{grid-template-columns:1fr 1fr;align-items:start}
+.launchers>*{min-width:0}
+.launchers h2{margin-bottom:6px;text-wrap:balance}
+#pdf,.launcher{border-radius:24px}
+#pdf{padding:clamp(24px,3.3vw,48px);background:radial-gradient(ellipse at 100% 105%,#1254c5,transparent 54%),linear-gradient(125deg,#13276f,#1346c1);color:white}
+.kicker{display:flex;align-items:center;gap:12px;font-weight:640;letter-spacing:-.01em;margin-bottom:20px}
+#pdf h2,#tips h2{font-size:clamp(1.6rem,2.3vw,1.89rem)}
+#pdf h2+p{font-size:1.08rem;color:#eff5ff}
+.inputs,.pdf-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.inputs label{flex:1 1 155px;font-size:.95rem;font-weight:620}
+.inputs input{display:block;background:white;width:100%;margin-top:6px;min-height:48px;border-radius:12px;padding:10px 14px;font-size:1.1rem;font-weight:550;font-variant-numeric:tabular-nums}
+#pdf :focus-visible{outline:3px solid #ffef99;outline-offset:3px}
+.inputs input[aria-invalid=true]{box-shadow:inset 0 0 0 3px #ffaf78}
+#pdf output{display:block;margin:24px 0 8px;font-size:1.25rem;font-weight:560;letter-spacing:-.02em;text-wrap:balance}
+#pdf strong{font-size:clamp(1.8rem,3vw,2.7rem);font-variant-numeric:tabular-nums;line-height:1.2;letter-spacing:-.04em}
+#pdf output[data-error]{font-size:1rem;color:#ffefad}
+.fine{color:#e9f2ff;font-size:.95rem}
+.pdf-links{margin-top:18px;gap:4px 20px}
+.pdf-links a{display:flex;align-items:center;min-height:44px;font-weight:620;color:white;text-decoration:underline;text-underline-offset:4px}
+.pdf-links a:hover{color:#fff3ac}
+.launcher{display:flex;align-items:flex-start;gap:18px;padding:clamp(18px,2.1vw,26px);background:white;border:1px solid var(--edge)}
+.launcher img{flex:none}
+.launcher p{color:#414f66}
+.launcher span{display:block;color:var(--blue);font-weight:610;margin-top:12px}
+.launcher i{font-style:normal}
+.launcher:hover{border-color:#6793ec;text-decoration:none;box-shadow:0 4px 18px #1539750c}
+.launcher:is(:hover,:focus-visible) span{text-decoration:underline;text-underline-offset:4px}
+#tips{margin-top:48px}
+#tips h2{margin-bottom:18px}
+.topics{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.topics>div{border-top:1px solid #d4deec}
+.topics h3{font-size:1.18rem;letter-spacing:-.025em;margin:16px 0 6px}
+.topics a{display:flex;align-items:center;min-height:44px;padding-block:8px;color:var(--blue)}
+@media(min-width:941px){
+  .launchers{grid-template-columns:minmax(0,9fr) minmax(0,11fr)}
+  #pdf{align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+  .more-tools{grid-template-columns:repeat(2,minmax(0,1fr));align-self:stretch}
+  .launcher{display:flex;flex-direction:column;gap:15px;padding:clamp(17px,1.8vw,22px)}
+  .launcher img{width:45px;height:45px}
+  .launcher div{flex:1;display:flex;flex-direction:column}
+  .launcher h2{font-size:1.28rem}
+  .launcher p{flex:1;font-size:.98rem}
+  #pdf{padding-inline:clamp(24px,2.75vw,36px)}
+}
+@media(max-width:940px){
+  .jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+  .jump a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;background:#e9efff;color:var(--blue);font-size:.95rem;font-weight:620;border-radius:14px}
+  .more-tools,.topics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .launchers{display:block}
+  .more-tools{margin-top:18px}
+}
+@media(max-width:720px){
+  .more-tools,.topics{grid-template-columns:1fr}
+  .resources nav{gap:16px}
+  .intro{margin-bottom:16px}
+  .jump{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .jump a{justify-content:center;text-align:center;font-size:.9rem;padding:8px 4px}
+  .launcher{gap:12px}
+  .launcher img{width:42px;height:42px}
+  #pdf{padding:22px}
+  #tips{margin-top:32px}
+}
+@media(max-width:375px){.launcher{display:block}.launcher img{margin-bottom:10px}}
+@media(forced-colors:active){#pdf,.inputs input,.launcher{border:1px solid CanvasText}}

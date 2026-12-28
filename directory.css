@@ -61,3 +61,17 @@ header{padding:20px 0}.brand{font-size:1.06rem;gap:8px}.brand img{width:25px;hei
 }
 @media(max-width:375px){header{flex-wrap:wrap;gap:12px}nav{font-size:.875rem}.platforms{justify-content:flex-start}.platforms button{padding-inline:7px;font-size:.875rem}.grid article{padding:18px}}
 @media(prefers-contrast:more){article,.search{border-color:#263e6b}}
+
+/* Shared navigation and resources. */
+.skip{position:absolute;left:12px;top:8px;transform:translateY(-150%);z-index:2;background:white;padding:10px 16px;color:var(--blue);border-radius:12px}
+.skip:focus{transform:none}
+header{gap:12px;flex-wrap:wrap}
+header nav{flex-wrap:wrap}
+#empty a{color:var(--blue);font-weight:590;text-decoration:underline;text-underline-offset:4px}
+header nav a,footer a,.guide-heading a,.quick-links a{display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.guide-heading,.quick-links{display:flex;align-items:center;gap:4px 20px;flex-wrap:wrap}
+.guide-heading{margin-bottom:18px;justify-content:space-between}
+#guides .guide-heading h2{margin-bottom:0}
+.guide-heading a,.quick-links a{font-weight:590;color:var(--blue)}
+.quick-links{margin-top:25px;gap:6px 30px;border-top:1px solid var(--edge);padding-top:14px}
+@media(max-width:660px){.quick-links{display:grid}.guide-heading{margin-bottom:10px}}
