@@ -32,6 +32,9 @@
 .launcher i{font-style:normal}
 .launcher:hover{border-color:#6793ec;text-decoration:none;box-shadow:0 4px 18px #1539750c}
 .launcher:is(:hover,:focus-visible) span{text-decoration:underline;text-underline-offset:4px}
+.extra-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.extra-tools .launcher{flex-direction:row}
+.extra-tools h2{margin-bottom:6px}
 #tips{margin-top:48px}
 #tips h2{margin-bottom:18px}
 .topics{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
@@ -57,7 +60,7 @@
   .more-tools{margin-top:18px}
 }
 @media(max-width:720px){
-  .more-tools,.topics{grid-template-columns:1fr}
+  .more-tools,.extra-tools,.topics{grid-template-columns:1fr}
   .resources nav{gap:16px}
   .intro{margin-bottom:16px}
   .jump{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}

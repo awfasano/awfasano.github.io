@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mean vs. median practice quiz with answers | AIcademy</title>
+<meta name="description" content="Try five free statistics questions about mean, median and outliers. Read a wait-time chart, check worked answers and retry the questions you missed.">
+<link rel="canonical" href="https://awfasano.github.io/tools/study-practice/">
+<link rel="icon" href="../../app-icons/6447424277.jpg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mean vs. median · Five practice questions">
+<meta property="og:description" content="One long wait can change the average. See what happens in a free interactive statistics quiz.">
+<meta property="og:url" content="https://awfasano.github.io/tools/study-practice/">
+<meta property="og:image" content="https://awfasano.github.io/app-icons/6447424277.jpg">
+<link rel="stylesheet" href="../../directory.css">
+<link rel="stylesheet" href="practice.css">
+<script src="practice.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "learningResourceType": "Practice quiz",
+  "name": "Mean vs. median practice quiz",
+  "url": "https://awfasano.github.io/tools/study-practice/",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "teaches": ["Arithmetic mean", "Median", "Effect of outliers"],
+  "author": {"@type": "Person", "name": "Anthony Fasano", "url": "https://awfasano.github.io/"},
+  "isPartOf": {"@type": "CollectionPage", "url": "https://awfasano.github.io/tools/"}
+}
+</script>
+</head>
+<body class="practice">
+<a class="skip" href="#practice">Skip to the questions</a>
+<header>
+  <a class="brand" href="../../"><img width="30" height="30" src="../../directory.svg" alt="">Anthony Fasano</a>
+  <nav aria-label="Main"><a href="../">Free tools</a><a href="#review">Study notes</a></nav>
+</header>
+<main>
+  <p class="eyebrow">AIcademy &nbsp; / &nbsp; Introductory statistics</p>
+  <h1>Mean vs. median</h1>
+  <p class="intro">How much can one long wait change the average? Try five free questions and check the reasoning behind each answer.</p>
+  <div id="practice">
+    <div id="example" hidden>
+      <figure>
+        <figcaption>Lunch line waits <span>Minutes</span></figcaption>
+        <div id="bars" aria-hidden="true"></div>
+        <p id="numbers"></p>
+      </figure>
+      <section class="card" aria-labelledby="question">
+        <p id="counter"></p>
+        <progress id="progress" aria-label="Questions answered" max="5" value="0"></progress>
+        <h2 id="question" tabindex="-1" aria-describedby="counter numbers"></h2>
+        <div id="answers" role="group" aria-labelledby="question"></div>
+        <div id="feedback" role="status" aria-atomic="true"></div>
+        <button id="next" hidden>Next question</button>
+      </section>
+    </div>
+    <section class="card" id="results" hidden aria-labelledby="result-title">
+      <h2 id="result-title" tabindex="-1"></h2>
+      <p id="summary"></p>
+      <button id="retry">Retry missed questions</button>
+      <button id="again">Start over</button>
+    </section>
+    <section id="worksheet" aria-label="Practice questions and answers">
+      <div data-values="3,4,5,8,10" data-answer="1">
+        <h2>What is the median wait time?</h2>
+        <p>Five people waited 3, 4, 5, 8 and 10 minutes.</p>
+        <ol><li>4 minutes</li><li>5 minutes</li><li>6 minutes</li></ol>
+        <details><summary>Check your answer</summary><p>The median is 5 minutes. The waits are in order, so take the third value. Two waits are shorter and two are longer.</p></details>
+      </div>
+      <div data-values="3,4,5,8,10" data-answer="2">
+        <h2>What is the mean wait time?</h2>
+        <p>Five people waited 3, 4, 5, 8 and 10 minutes.</p>
+        <ol><li>5 minutes</li><li>7 minutes</li><li>6 minutes</li></ol>
+        <details><summary>Check your answer</summary><p>The mean is 6 minutes. Add the five waits to get 30 minutes in total, then divide by 5.</p></details>
+      </div>
+      <div data-values="3,4,5,8,30" data-answer="0">
+        <h2>The longest wait rose from 10 to 30 minutes. What is the new mean?</h2>
+        <p>Five people now waited 3, 4, 5, 8 and 30 minutes.</p>
+        <ol><li>10 minutes</li><li>6 minutes</li><li>26 minutes</li></ol>
+        <details><summary>Check your answer</summary><p>The new mean is 10 minutes. The total increased by 20 minutes. Spread over five people, this adds 4 minutes to the original mean of 6.</p></details>
+      </div>
+      <div data-values="3,4,5,8,30" data-answer="2">
+        <h2>Why did the median stay at 5 when the longest wait rose from 10 to 30?</h2>
+        <p>The waits changed from 3, 4, 5, 8 and 10 to 3, 4, 5, 8 and 30 minutes.</p>
+        <ol><li>The total stayed the same.</li><li>The median always ignores changes.</li><li>The middle value stayed the same.</li></ol>
+        <details><summary>Check your answer</summary><p>The middle value stayed the same. The longest wait was still last in the list, so the third value was still 5.</p></details>
+      </div>
+      <div data-values="4,7,10,15" data-answer="1">
+        <h2>Four people joined a different line. What is their median wait?</h2>
+        <p>They waited 4, 7, 10 and 15 minutes.</p>
+        <ol><li>7 minutes</li><li>8.5 minutes</li><li>9 minutes</li></ol>
+        <details><summary>Check your answer</summary><p>The median is 8.5 minutes. An even number of waits gives two middle values. Add 7 and 10, then divide 17 by 2.</p></details>
+      </div>
+    </section>
+  </div>
+  <section id="review" aria-labelledby="notes">
+    <h2 id="notes">Study notes</h2>
+    <div class="notes">
+      <div><h3>Mean</h3><p>Add the values and divide by how many there are. A single unusually long wait can pull this average upward.</p></div>
+      <div><h3>Median</h3><p>Put the values in order. Take the middle value, or average the two middle values if the count is even.</p></div>
+      <div><h3>Try it on paper</h3><p>For the waits 3, 4, 5, 8 and 10, replace 10 with 50 minutes. Predict what will happen to each measure before you calculate it.</p>
+      <details><summary>Show the calculation</summary><p>For 3, 4, 5, 8 and 50, the mean is 70 ÷ 5 = 14 minutes. The median is still 5 minutes.</p></details></div>
+    </div>
+  </section>
+  <aside aria-labelledby="app">
+    <img class="icon" src="../../app-icons/6447424277.jpg" width="64" height="64" alt="">
+    <div><h2 id="app">Practice from your own notes</h2>
+    <p>AIcademy for iPhone and iPad lets you write flashcards, try practice quizzes and revisit missed questions. Some features require Premium.</p>
+    <div class="links"><a href="https://apps.apple.com/app/apple-store/id6447424277?pt=121042041&amp;ct=studypractice&amp;mt=8">View AIcademy on the App Store</a><a href="https://awfasano.github.io/aicademy-pages/study-notes-to-practice.html">Turn notes into questions by hand</a></div>
+    </div>
+  </aside>
+</main>
+<footer><a href="../">All free tools</a><a href="#practice">Back to practice ↑</a></footer>
+</body>
+</html>

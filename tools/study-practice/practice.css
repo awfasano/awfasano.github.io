@@ -1,0 +1,62 @@
+.practice header nav a{display:inline-flex}
+main{padding:clamp(10px,2.3vw,30px) 0 48px}
+#practice,#review{scroll-margin-top:20px}
+.eyebrow,#counter{font-size:.93rem;font-weight:650;color:var(--blue)}
+.eyebrow{margin-bottom:8px}
+.intro{font-size:clamp(1rem,1.5vw,1.23rem);color:#485979;margin:12px 0 28px;max-width:62ch}
+#example,.notes{display:grid;gap:20px}
+#example{grid-template-columns:9fr 11fr;align-items:start}
+figure,.card,#worksheet>div,aside{border-radius:24px;padding:clamp(22px,3.2vw,38px)}
+.card,#worksheet>div{background:white;border:1px solid var(--edge)}
+figure{background:radial-gradient(ellipse at 100% 105%,#1254c5,transparent 54%),linear-gradient(125deg,#13276f,#1346c1);color:white;margin:0}
+figcaption{display:flex;align-items:baseline;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;font-size:1.3rem;font-weight:650;letter-spacing:-.02em}
+figcaption span{font-size:.95rem;font-weight:500;color:#d6e3ff}
+#bars{height:clamp(142px,14vw,180px);display:flex;align-items:flex-end;justify-content:center;gap:6%;margin-top:44px;border-bottom:1px solid #d2e2ff}
+#bars span{position:relative;flex:1;max-width:58px;background:#a7edfa;border-radius:8px 8px 0 0}
+#bars b{position:absolute;bottom:100%;left:0;width:100%;text-align:center;padding-bottom:5px;font-variant-numeric:tabular-nums}
+#numbers{margin-top:18px;font-size:1.05rem}
+progress{display:block;width:100%;height:7px;margin:10px 0 20px;accent-color:var(--blue)}
+h2{font-size:clamp(1.3rem,2.2vw,1.72rem);text-wrap:pretty}
+#answers{display:grid;gap:10px;margin-top:20px}
+button{border-radius:14px;min-height:46px}
+#answers button{display:flex;align-items:center;gap:12px;text-align:left;border:1px solid #bac9df;padding:10px 12px}
+#answers span{display:grid;place-items:center;border-radius:50%;background:#eaf0fd;color:var(--blue);width:30px;height:30px;flex:none;font-size:.94rem}
+#answers [aria-disabled]{cursor:default;background:white}
+#answers .correct{color:#106247;background:#e7f9f1;border-color:#267753}
+#answers .incorrect{color:#9e3b14;background:#fff4ed;border-color:#b4461b}
+#answers :is(.correct,.incorrect) span{color:inherit;background:white;font-size:1.2rem}
+#feedback:not(:empty),#summary,#worksheet>div+div{margin-top:16px}
+#next{scroll-margin-bottom:20px}
+#next,#retry,#again{margin:16px 10px 0 0;color:white;background:var(--blue)}
+:is(#next,#retry,#again):hover{background:#123993}
+#retry:not([hidden])+#again{color:var(--blue);background:#eaf0fd}
+#review{margin:40px 0}
+.notes{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:16px}
+.notes>div{border-top:1px solid #d4deec}
+h3{font-size:1.18rem;letter-spacing:-.025em;margin:14px 0 6px}
+#worksheet h2+p,aside p{margin-top:8px}
+.notes p,aside p{color:#414f66}
+summary,.links a{padding-block:10px;font-weight:610;color:var(--blue);cursor:pointer}
+summary:hover{text-decoration:underline;text-underline-offset:4px}
+aside{display:flex;gap:20px;align-items:flex-start;background:#eaf0fd}
+.links{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:8px}
+@media(max-width:720px){
+  .practice nav{gap:14px}
+  .intro{margin-bottom:16px}
+  #example,.notes{grid-template-columns:1fr;gap:14px}
+  figure,.card,#worksheet>div,aside{padding:18px}
+  figcaption{font-size:1.08rem}
+  #bars{height:72px;margin-top:32px}
+  #numbers{margin-top:10px;font-size:.95rem}
+  #answers{margin-top:14px}
+  progress{margin-bottom:14px}
+  #review{margin:28px 0}
+  aside{flex-direction:column;gap:12px}
+  aside img{width:48px;height:48px}
+}
+@media(max-width:360px){.practice header nav a:last-child{display:none}}
+@media(forced-colors:active){
+  #bars span{background:CanvasText;forced-color-adjust:none}
+  #bars b{color:CanvasText}
+  figure,aside,button{border:1px solid CanvasText}
+}
